@@ -25,6 +25,82 @@
   }
  },
  {
+  "code": "MV-02",
+  "title": "Sala esquinera gris claro con chaise, capitonada",
+  "price": 6260,
+  "originalPrice": 8500,
+  "cashPrice": 6260,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "230 x 160 cm",
+  "brand": "",
+  "description": "Sala en L color gris claro con chaise y respaldo capitonado, patas de madera. Mide aprox. 230 x 160 cm. En buen estado, sin roturas visibles; se entrega tal cual con sus cojines.",
+  "photos": [
+   "images/mv-02-1.jpg"
+  ],
+  "status": "oferta",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c5036175-b40d-4208-ae9f-42ae974e1f04"
+  },
+  "en": {
+   "title": "Light gray tufted corner sofa with chaise",
+   "description": "Light gray L-shaped sofa with chaise, tufted back and wooden legs. About 230 x 160 cm. Good condition, no visible tears; sold as is with its cushions.",
+   "size": "230 x 160 cm"
+  },
+  "lockPay": true
+ },
+ {
+  "code": "MV-03",
+  "title": "Tapete shaggy gris oxford para sala",
+  "price": 1050,
+  "originalPrice": 3099,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "200 x 250 cm",
+  "brand": "",
+  "description": "Tapete de pelo largo (shaggy) gris oscuro, comprado en Home Depot. Medida aprox. 200 x 250 cm. En buen estado, se entrega aspirado.",
+  "photos": [
+   "images/mv-03-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fd285d99-5ab2-4bb9-897b-de4ec291fb10"
+  },
+  "en": {
+   "title": "Charcoal gray shag area rug",
+   "description": "Dark gray long-pile (shag) rug from Home Depot. About 200 x 250 cm. Good condition, vacuumed before handover.",
+   "size": "200 x 250 cm"
+  }
+ },
+ {
+  "code": "MV-04",
+  "title": "Mesa de centro de vidrio y madera nogal Sonheo",
+  "price": 1260,
+  "originalPrice": 1888,
+  "cashPrice": 1260,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "110 x 60 x 45 cm",
+  "brand": "Sonheo",
+  "description": "Mesa de centro rectangular con cubierta de vidrio templado y base color nogal con repisa inferior. Mide aprox. 110 x 60 x 45 cm. En buen estado, sin roturas.",
+  "photos": [
+   "images/mv-04-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9be11c3c-b684-4f03-a6b1-317f4edb3178"
+  },
+  "en": {
+   "title": "Sonheo glass and walnut coffee table",
+   "description": "Rectangular coffee table with a tempered glass top and a walnut-finish base with a lower shelf. About 110 x 60 x 45 cm. Good condition, nothing broken.",
+   "size": "110 x 60 x 45 cm"
+  }
+ },
+ {
   "code": "MV-05",
   "title": "Pantalla LG 75\" 4K UHD Smart TV ThinQ AI (75UN8000)",
   "price": 12500,
@@ -80,6 +156,56 @@
   }
  },
  {
+  "code": "MV-07",
+  "title": "Tocadiscos Sony PS-LX310BT Bluetooth automático",
+  "price": 2300,
+  "originalPrice": 4200,
+  "cashPrice": 2300,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "43 x 37 x 11 cm",
+  "brand": "Sony",
+  "description": "Tocadiscos Sony PS-LX310BT con Bluetooth, automático, con preamplificador integrado y tapa acrílica. Funciona perfecto; se conecta a bocinas o audífonos Bluetooth. Incluye eliminador.",
+  "photos": [
+   "images/mv-07-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c3719e68-5733-429c-9eb5-d84eadb559e4"
+  },
+  "en": {
+   "title": "Sony PS-LX310BT automatic Bluetooth turntable",
+   "description": "Sony PS-LX310BT automatic turntable with Bluetooth, built-in preamp and acrylic dust cover. Works perfectly; pairs with Bluetooth speakers or headphones. Power adapter included.",
+   "size": "43 x 37 x 11 cm"
+  }
+ },
+ {
+  "code": "MV-08",
+  "title": "Bocina Sonos Roam 2 negra, WiFi + Bluetooth",
+  "price": 1050,
+  "originalPrice": 3699,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "17 x 6 x 6 cm",
+  "brand": "Sonos",
+  "description": "Bocina portátil Sonos Roam 2 color negro, WiFi y Bluetooth, AirPlay 2, resistente al agua IP67. En muy buen estado. Se entrega restablecida de fábrica con cable USB-C.",
+  "photos": [
+   "images/mv-08-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-dc85a576-74fa-456a-a116-0b10456b6e29"
+  },
+  "en": {
+   "title": "Sonos Roam 2 speaker, black, Wi-Fi + Bluetooth",
+   "description": "Black Sonos Roam 2 portable speaker: Wi-Fi and Bluetooth, AirPlay 2, IP67 waterproof. Very good condition. Factory reset, with USB-C cable.",
+   "size": "17 x 6 x 6 cm"
+  }
+ },
+ {
   "code": "MV-09",
   "title": "Lámpara de pie trípode de madera con pantalla gris oscuro",
   "price": 510,
@@ -104,6 +230,161 @@
    "size": "155 cm tall"
   },
   "wasPrice": 640
+ },
+ {
+  "code": "MV-10",
+  "title": "Lámpara de esquina LED RGB con control y app WiFi",
+  "price": 240,
+  "originalPrice": 530,
+  "cashPrice": 240,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Alto 150 cm",
+  "brand": "",
+  "description": "Lámpara de pie LED RGB para esquina, cambia de colores, con control remoto y app WiFi. Altura aprox. 150 cm. Funciona perfecto.",
+  "photos": [
+   "images/mv-10-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-31288fce-6488-4559-b8f8-6dcecbcda264"
+  },
+  "en": {
+   "title": "RGB LED corner lamp with remote and Wi-Fi app",
+   "description": "Color-changing RGB LED corner floor lamp with remote control and Wi-Fi app. About 150 cm tall. Works perfectly.",
+   "size": "150 cm tall"
+  },
+  "wasPrice": 270
+ },
+ {
+  "code": "MV-11",
+  "title": "Muro verde artificial, paneles de follaje (lote)",
+  "price": 450,
+  "originalPrice": 1294,
+  "cashPrice": 450,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "Cubre 200 x 260 cm",
+  "brand": "",
+  "description": "Lote de paneles de follaje artificial tipo boj con helechos decorativos, cubre aprox. 2 x 2.6 m. En buen estado, color verde intenso. Se entregan desmontados.",
+  "photos": [
+   "images/mv-11-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-15d1bc7d-8558-4d79-bb69-dba1227a9cc7"
+  },
+  "en": {
+   "title": "Artificial green wall, foliage panels (lot)",
+   "description": "Lot of artificial boxwood foliage panels with decorative ferns, covers about 2 x 2.6 m. Good condition, deep green. Handed over already taken down.",
+   "size": "Covers 200 x 260 cm"
+  }
+ },
+ {
+  "code": "MV-12",
+  "title": "Lámpara de pared LED lineal negra (arbotante)",
+  "price": 170,
+  "originalPrice": 350,
+  "cashPrice": 170,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "60 cm de largo",
+  "brand": "",
+  "description": "Arbotante LED lineal color negro, luz cálida, aprox. 60 cm. Funciona perfecto; se entrega desmontado (requiere instalación eléctrica). Hay 2 disponibles. Precio por pieza.",
+  "photos": [
+   "images/mv-12-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-493f4a8e-0353-4bc0-a6ff-1b0895311878",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac2dbd7b-b8fb-4757-bbf2-995458b2410b"
+  },
+  "en": {
+   "title": "Black linear LED wall sconce",
+   "description": "Black linear LED wall sconce, warm light, about 60 cm. Works perfectly; handed over uninstalled (needs an electrician to mount). 2 available. Price is per piece.",
+   "size": "60 cm long"
+  },
+  "qty": 2,
+  "allPrice": 640,
+  "wasPrice": 320
+ },
+ {
+  "code": "MV-13",
+  "title": "Espejo de cuerpo completo en arco Antok 180 x 71 cm",
+  "price": 1260,
+  "originalPrice": 3438,
+  "cashPrice": 1260,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "180 x 71 cm",
+  "brand": "Antok",
+  "description": "Espejo de cuerpo completo Antok en forma de arco, 180 x 71 cm, con marco delgado de aluminio y vidrio HD con respaldo de seguridad. Se puede colgar o recargar en la pared. En buen estado, sin manchas ni despostilladuras.",
+  "photos": [
+   "images/mv-13-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cb38bf2b-bc49-4db4-ade8-73322c0eb846"
+  },
+  "en": {
+   "title": "Antok arched full-length mirror 180 x 71 cm",
+   "description": "Antok arched full-length mirror, 180 x 71 cm, thin aluminum frame and HD glass with safety backing. Hang it or lean it against the wall. Good condition, no spots or chips.",
+   "size": "180 x 71 cm"
+  }
+ },
+ {
+  "code": "MV-14",
+  "title": "Espejo de pared ondulado irregular sin marco",
+  "price": 530,
+  "originalPrice": 1143,
+  "cashPrice": 530,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "100 x 60 cm",
+  "brand": "",
+  "description": "Espejo decorativo de forma orgánica/ondulada, sin marco. Medidas aprox. 100 x 60 cm. En buen estado, listo para colgar.",
+  "photos": [
+   "images/mv-14-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b4979dbe-2483-4bce-9f0c-e97829e184c4"
+  },
+  "en": {
+   "title": "Frameless wavy wall mirror",
+   "description": "Decorative frameless mirror with an organic, wavy shape. About 100 x 60 cm. Good condition, ready to hang.",
+   "size": "100 x 60 cm"
+  }
+ },
+ {
+  "code": "MV-15",
+  "title": "Fuente de agua de piedra volcánica con plantas",
+  "price": 580,
+  "originalPrice": 2000,
+  "cashPrice": 580,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "70 x 35 x 50 cm",
+  "brand": "",
+  "description": "Fuente decorativa artesanal de piedra volcánica con cascada en niveles, piedras de río y macetas con plantas. Medidas aprox. 70 x 35 x 50 cm. Incluye bomba eléctrica; funciona perfecto.",
+  "photos": [
+   "images/mv-15-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a7d915e2-6e05-4696-ab24-44ed52db2462"
+  },
+  "en": {
+   "title": "Volcanic stone water fountain with plants",
+   "description": "Handmade volcanic stone fountain with a tiered waterfall, river stones and planters. About 70 x 35 x 50 cm. Electric pump included; works perfectly.",
+   "size": "70 x 35 x 50 cm"
+  }
  },
  {
   "code": "MV-16",
@@ -157,31 +438,6 @@
   }
  },
  {
-  "code": "MV-15",
-  "title": "Fuente de agua de piedra volcánica con plantas",
-  "price": 580,
-  "originalPrice": 2000,
-  "cashPrice": 580,
-  "delivery": 0,
-  "category": "Decoración",
-  "condition": "Buen estado",
-  "size": "70 x 35 x 50 cm",
-  "brand": "",
-  "description": "Fuente decorativa artesanal de piedra volcánica con cascada en niveles, piedras de río y macetas con plantas. Medidas aprox. 70 x 35 x 50 cm. Incluye bomba eléctrica; funciona perfecto.",
-  "photos": [
-   "images/mv-15-1.jpg"
-  ],
-  "status": "disponible",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a7d915e2-6e05-4696-ab24-44ed52db2462"
-  },
-  "en": {
-   "title": "Volcanic stone water fountain with plants",
-   "description": "Handmade volcanic stone fountain with a tiered waterfall, river stones and planters. About 70 x 35 x 50 cm. Electric pump included; works perfectly.",
-   "size": "70 x 35 x 50 cm"
-  }
- },
- {
   "code": "MV-18",
   "title": "Aire portátil Mirage X-One 14,000 BTU frío/calor",
   "price": 4700,
@@ -229,6 +485,31 @@
    "title": "Dyson Hot+Cool HP04: purifier, heater and fan",
    "description": "White/silver Dyson Pure Hot+Cool HP04: HEPA air purifier, heater and fan in one, with remote. Japanese version (2020). Excellent condition.",
    "size": "25 x 25 x 102 cm"
+  }
+ },
+ {
+  "code": "MV-20",
+  "title": "Reloj de pared 3D DIY grande, números negros",
+  "price": 170,
+  "originalPrice": 399,
+  "cashPrice": 170,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "Diámetro 100–120 cm",
+  "brand": "",
+  "description": "Reloj de pared decorativo tipo DIY con números y manecillas negras que se adhieren directo a la pared, mecanismo silencioso. Diámetro ajustable aprox. 100–120 cm. Funciona perfecto.",
+  "photos": [
+   "images/mv-20-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cc7a304e-0f0d-4ecb-b81d-a9ea377b5fc2"
+  },
+  "en": {
+   "title": "Large DIY 3D wall clock, black numbers",
+   "description": "Decorative DIY wall clock with black numbers and hands that stick straight onto the wall, silent movement. Adjustable diameter, about 100–120 cm. Works perfectly.",
+   "size": "100–120 cm diameter"
   }
  },
  {
@@ -286,6 +567,31 @@
   "allPrice": 3140
  },
  {
+  "code": "MV-23",
+  "title": "Arenero automático autolimpiable MeoWant WiFi + tapete",
+  "price": 3340,
+  "originalPrice": 6479,
+  "cashPrice": 3340,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "60 x 58 x 68 cm",
+  "brand": "MeoWant",
+  "description": "Arenero automático MeoWant MW-SC01 con autolimpieza, app WiFi y sensores de seguridad, para gatos grandes o varios gatos. Incluye tapete atrapa arena. Funciona perfecto; se entrega lavado y desinfectado. Este se puede recoger hasta el 16 o 17 de diciembre.",
+  "photos": [
+   "images/mv-23-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5c183d1b-311c-49a7-9ee2-8991f59fde29"
+  },
+  "en": {
+   "title": "MeoWant self-cleaning Wi-Fi litter box + mat",
+   "description": "MeoWant MW-SC01 automatic self-cleaning litter box with Wi-Fi app and safety sensors, for big cats or multi-cat homes. Litter-trapping mat included. Works perfectly; washed and disinfected before handover. This one can be picked up until December 16 or 17.",
+   "size": "60 x 58 x 68 cm"
+  }
+ },
+ {
   "code": "MV-24",
   "title": "Rueda de ejercicio para gatos de madera con escalones",
   "price": 1360,
@@ -308,6 +614,31 @@
    "title": "Wooden cat exercise wheel with steps",
    "description": "Wooden cat exercise wheel with carpeted track, steps and two feeders. About 100 x 35 x 85 cm. Almost new (bought May 2026), excellent condition.",
    "size": "100 x 35 x 85 cm"
+  }
+ },
+ {
+  "code": "MV-25",
+  "title": "Poste rascador para gato Feandrea 73 cm sisal",
+  "price": 370,
+  "originalPrice": 608,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "38 x 38 x 73 cm",
+  "brand": "Feandrea",
+  "description": "Poste rascador Feandrea de 73 cm de alto con base de 38 x 38 cm, cubierto de sisal, color marrón rústico. En buen estado con el desgaste normal del sisal por uso. Estable y listo para usar.",
+  "photos": [
+   "images/mv-25-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5d21df59-d4e0-45b8-8eb5-39c7685d56de"
+  },
+  "en": {
+   "title": "Feandrea 73 cm sisal cat scratching post",
+   "description": "Feandrea scratching post, 73 cm tall on a 38 x 38 cm base, sisal-wrapped, rustic brown. Good condition with normal sisal wear. Sturdy and ready to use.",
+   "size": "38 x 38 x 73 cm"
   }
  },
  {
@@ -336,6 +667,85 @@
   }
  },
  {
+  "code": "MV-27",
+  "title": "Casa / cubo para gato blanco estilo minimalista",
+  "price": 480,
+  "originalPrice": 1199,
+  "cashPrice": 480,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "45 x 40 x 60 cm aprox.",
+  "brand": "",
+  "description": "Casa para gato estilo minimalista color blanco/beige con estructura metálica y tela tipo bouclé, con espacio para dormir. En buen estado y limpia. Ideal para un rincón de la sala.",
+  "photos": [
+   "images/mv-27-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6dfd1d43-3561-48dc-9321-074495d8d739"
+  },
+  "en": {
+   "title": "White minimalist cat house / cube",
+   "description": "Minimalist white/beige cat house with a metal frame and bouclé-style fabric, with a sleeping space. Good condition and clean. Perfect for a living room corner.",
+   "size": "About 45 x 40 x 60 cm"
+  }
+ },
+ {
+  "code": "MV-28",
+  "title": "Mesa de comedor rústica de madera oscura con patas en X, para 6",
+  "price": 5220,
+  "originalPrice": 0,
+  "cashPrice": 5220,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "180–200 x 90 x 76 cm aprox.",
+  "brand": "",
+  "description": "Mesa de comedor de madera estilo rústico en tono oscuro con patas cruzadas en X, para 6 personas (aprox. 180–200 x 90 cm). En buen estado con el desgaste normal de uso. Las sillas grises estilo Eames se venden por separado.",
+  "photos": [
+   "images/mv-28-1.jpg"
+  ],
+  "status": "oferta",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2b4f992e-9aed-43fd-a8d2-773922c128cd"
+  },
+  "en": {
+   "title": "Rustic dark wood dining table with X legs, seats 6",
+   "description": "Rustic dark wood dining table with crossed X legs, seats 6 (about 180–200 x 90 cm). Good condition with normal wear. The gray Eames-style chairs are sold separately.",
+   "size": "About 180–200 x 90 x 76 cm"
+  },
+  "lockPay": true
+ },
+ {
+  "code": "MV-29",
+  "title": "Sillas de comedor estilo Eames gris con patas de madera",
+  "price": 320,
+  "originalPrice": 648,
+  "cashPrice": 320,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "46 x 53 x 82 cm aprox. c/u",
+  "brand": "",
+  "description": "Sillas de comedor estilo Eames color gris, asiento de polipropileno y patas de madera. Hay 5 disponibles, en buen estado. Precio por silla.",
+  "photos": [
+   "images/mv-29-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c4796b28-6a68-4d3f-b735-ab5b06885716",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-7778360b-4e9e-48fe-9b1d-85f7cbd2e9b7"
+  },
+  "en": {
+   "title": "Gray Eames-style dining chairs with wooden legs",
+   "description": "Gray Eames-style dining chairs with polypropylene seats and wooden legs. 5 available, good condition. Price is per chair.",
+   "size": "About 46 x 53 x 82 cm each"
+  },
+  "qty": 5,
+  "allPrice": 1600
+ },
+ {
   "code": "MV-30",
   "title": "Mesa redonda de cristal estilo Eames + 1 silla gris",
   "price": 1050,
@@ -359,6 +769,57 @@
    "title": "Round glass Eames-style table + 1 gray chair",
    "description": "Round table with an approx. 80 cm tempered glass top and Eames-style wooden legs with black metal cross bars. Includes one gray Eames-style chair (same as the dining chairs). Good condition, great for a breakfast nook or small space.",
    "size": "Table about Ø 80 x 73 cm"
+  }
+ },
+ {
+  "code": "MV-31",
+  "title": "Aparador negro acanalado Merax 121 cm",
+  "price": 2930,
+  "originalPrice": 0,
+  "cashPrice": 2930,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Con detalles de uso",
+  "size": "121 x 42 x 76 cm",
+  "brand": "Merax",
+  "description": "Aparador/buffet marca Merax en negro con frente curvo acanalado y estantes ajustables, de 121 x 42 x 76 cm. A considerar: tiene detalles en la pintura y pequeños raspones en las puntas de las patas. Muy buen espacio de guardado para comedor o sala.",
+  "photos": [
+   "images/mv-31-1.jpg"
+  ],
+  "status": "oferta",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b859563a-a203-463d-b6b1-96b675b060aa"
+  },
+  "en": {
+   "title": "Merax black fluted sideboard, 121 cm",
+   "description": "Black Merax sideboard/buffet with a curved fluted front and adjustable shelves, 121 x 42 x 76 cm. Note: some paint marks and small scuffs on the leg tips. Lots of storage for a dining or living room.",
+   "size": "121 x 42 x 76 cm"
+  },
+  "lockPay": true
+ },
+ {
+  "code": "MV-32",
+  "title": "Cómoda negra 6 cajones con jaladeras doradas",
+  "price": 370,
+  "originalPrice": 0,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Con detalles de uso",
+  "size": "140 x 45 x 80 cm aprox.",
+  "brand": "",
+  "description": "Cómoda hecha a la medida en color negro con 6 cajones (3 chicos y 3 grandes), jaladeras y detalles dorados y patas metálicas doradas, aprox. 140 x 45 x 80 cm. Funciona bien; la cubierta tiene rayones visibles por uso. Precio fijo.",
+  "photos": [
+   "images/mv-32-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cad349b0-9a03-4875-a543-a83e13ad87b5"
+  },
+  "en": {
+   "title": "Black 6-drawer dresser with gold handles",
+   "description": "Custom-made black dresser with 6 drawers (3 small, 3 large), gold handles and trim, and gold metal legs, about 140 x 45 x 80 cm. Works fine; the top has visible scratches from use. Fixed price.",
+   "size": "About 140 x 45 x 80 cm"
   }
  },
  {
@@ -386,6 +847,36 @@
    "size": "111 x 47 x 95 cm",
    "description": "Black IKEA FJÄLLBO sideboard: steel frame with mesh doors and a solid pine top/shelf, 111 x 47 x 95 cm. Good condition. Industrial style, great for a living or dining room."
   }
+ },
+ {
+  "code": "MV-34",
+  "title": "Bancos altos de bar negros giratorios con pistón",
+  "price": 320,
+  "originalPrice": 943,
+  "cashPrice": 320,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "Altura ajustable 85–105 cm",
+  "brand": "Miereirl",
+  "description": "Bancos/taburetes de bar marca Miereirl con asiento y respaldo de polipropileno negro, giratorios, con pistón para ajustar la altura y aro para los pies. Hay 4 en buen estado. Precio por banco.",
+  "photos": [
+   "images/mv-34-1.jpg",
+   "images/mv-34-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9e0058d9-0592-442c-a1f8-972044a73209",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d14a8c98-8d4b-40c1-b637-8b235fd00673"
+  },
+  "en": {
+   "title": "Black swivel bar stools with gas lift",
+   "description": "Miereirl bar stools with black polypropylene seat and back, swivel, gas lift for height and a footrest ring. 4 available, good condition. Price is per stool.",
+   "size": "Adjustable height 85–105 cm"
+  },
+  "qty": 4,
+  "allPrice": 1280,
+  "wasPrice": 430
  },
  {
   "code": "MV-35",
@@ -440,6 +931,56 @@
   }
  },
  {
+  "code": "MV-37",
+  "title": "Microondas Whirlpool 1.1 pies³ WM1211D plata",
+  "price": 950,
+  "originalPrice": 2129,
+  "cashPrice": 950,
+  "delivery": 0,
+  "category": "Electrodomésticos",
+  "condition": "Buen estado",
+  "size": "52 x 41 x 31 cm",
+  "brand": "Whirlpool",
+  "description": "Horno de microondas Whirlpool modelo WM1211D de 1.1 pies cúbicos en plata/negro. Funciona perfectamente, en buen estado. Comprado en 2021.",
+  "photos": [
+   "images/mv-37-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd868867-165f-46ef-9624-062ab4eb62a8"
+  },
+  "en": {
+   "title": "Whirlpool 1.1 cu ft microwave WM1211D, silver",
+   "description": "Whirlpool WM1211D 1.1 cubic foot microwave in silver/black. Works perfectly, good condition. Bought in 2021.",
+   "size": "52 x 41 x 31 cm"
+  }
+ },
+ {
+  "code": "MV-38",
+  "title": "Freidora de aire Instant Vortex 6 qt (5.7 L)",
+  "price": 630,
+  "originalPrice": 1925,
+  "cashPrice": 630,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "5.7 L",
+  "brand": "Instant",
+  "description": "Freidora de aire Instant Vortex de 6 cuartos (5.7 L) en color negro, con panel digital y canasta antiadherente. Funciona perfectamente y está en buen estado.",
+  "photos": [
+   "images/mv-38-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3a7cedc6-ddb1-40ea-bda0-9f3caba72e40"
+  },
+  "en": {
+   "title": "Instant Vortex 6 qt (5.7 L) air fryer",
+   "description": "Black Instant Vortex 6-quart (5.7 L) air fryer with digital panel and nonstick basket. Works perfectly, good condition.",
+   "size": "5.7 L"
+  }
+ },
+ {
   "code": "MV-39",
   "title": "Cafetera Nespresso Lattissima con espumador de leche",
   "price": 2500,
@@ -466,6 +1007,106 @@
   "wasPrice": 2930
  },
  {
+  "code": "MV-40",
+  "title": "Tostador Hamilton Beach 2 rebanadas acero inox",
+  "price": 270,
+  "originalPrice": 579,
+  "cashPrice": 270,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "29 x 18 x 19 cm",
+  "brand": "Hamilton Beach",
+  "description": "Tostador Hamilton Beach de 2 rebanadas en acero inoxidable/negro, con funciones para bagel, descongelar y mantener caliente. Funciona perfectamente.",
+  "photos": [
+   "images/mv-40-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-f697ec5d-a4b8-45da-ad3e-1c184e299202"
+  },
+  "en": {
+   "title": "Hamilton Beach 2-slice stainless toaster",
+   "description": "Hamilton Beach 2-slice toaster in stainless steel/black, with bagel, defrost and keep-warm settings. Works perfectly.",
+   "size": "29 x 18 x 19 cm"
+  }
+ },
+ {
+  "code": "MV-41",
+  "title": "Juego de cuchillos Farberware con bloque de madera",
+  "price": 270,
+  "originalPrice": 499,
+  "cashPrice": 270,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Con detalles de uso",
+  "size": "Bloque 15 x 10 x 35 cm",
+  "brand": "Farberware",
+  "description": "Juego de cuchillos Farberware con bloque de madera y mangos negros con remaches. A considerar: le faltan 3 cuchillos del juego. Uso normal; se entregan limpios.",
+  "photos": [
+   "images/mv-41-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-88cb200d-801a-4f4f-856d-da30663fb761"
+  },
+  "en": {
+   "title": "Farberware knife set with wooden block",
+   "description": "Farberware knife set with wooden block and riveted black handles. Note: 3 knives from the set are missing. Normal use; handed over clean.",
+   "size": "Block 15 x 10 x 35 cm"
+  }
+ },
+ {
+  "code": "MV-42",
+  "title": "Portautensilios de acero inoxidable",
+  "price": 170,
+  "originalPrice": 279,
+  "cashPrice": 170,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "Ø 12 x 18 cm",
+  "brand": "",
+  "description": "Portautensilios cilíndrico de acero inoxidable perforado para cocina. En buen estado.",
+  "photos": [
+   "images/mv-42-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fa68d0fd-8f6a-4b4e-8bae-fa28aad2672f"
+  },
+  "en": {
+   "title": "Stainless steel utensil holder",
+   "description": "Perforated stainless steel cylindrical kitchen utensil holder. Good condition.",
+   "size": "Ø 12 x 18 cm"
+  }
+ },
+ {
+  "code": "MV-43",
+  "title": "Escurridor de platos 2 niveles acero inoxidable",
+  "price": 110,
+  "originalPrice": 399,
+  "cashPrice": 110,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "50 x 25 x 38 cm aprox.",
+  "brand": "",
+  "description": "Escurridor de platos de acero inoxidable de dos niveles con charola para escurrir. En buen estado y limpio.",
+  "photos": [
+   "images/mv-43-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd5becac-ec2c-42ba-a641-efbbab915135"
+  },
+  "en": {
+   "title": "2-tier stainless steel dish rack",
+   "description": "Two-tier stainless steel dish drying rack with drip tray. Good condition and clean.",
+   "size": "About 50 x 25 x 38 cm"
+  }
+ },
+ {
   "code": "MV-44",
   "title": "Despachador de agua Whirlpool carga inferior frío/caliente",
   "price": 2090,
@@ -489,6 +1130,209 @@
    "description": "Whirlpool bottom-load water dispenser (the 11 or 19 L jug hides inside the base), compressor cooling and digital temperature panel. Works perfectly, good condition. About 34 x 31 x 104 cm.",
    "size": "34 x 31 x 104 cm"
   }
+ },
+ {
+  "code": "MV-45",
+  "title": "Mueble cafetero de madera café con cajón y puertas",
+  "price": 950,
+  "originalPrice": 1639,
+  "cashPrice": 950,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "60 x 40 x 85 cm aprox.",
+  "brand": "",
+  "description": "Mueble cafetero/alacena en tono madera café con un cajón superior y dos puertas, aprox. 60 x 40 x 85 cm. En buen estado. Ideal para la estación de café o como mueble auxiliar.",
+  "photos": [
+   "images/mv-45-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2d01fe95-f232-4cdd-bd65-70b0b0a7c452"
+  },
+  "en": {
+   "title": "Brown wood coffee cabinet with drawer and doors",
+   "description": "Brown wood-tone coffee bar/pantry cabinet with a top drawer and two doors, about 60 x 40 x 85 cm. Good condition. Great as a coffee station or extra storage.",
+   "size": "About 60 x 40 x 85 cm"
+  }
+ },
+ {
+  "code": "MV-46",
+  "title": "Barra de luz LED bajo gabinete para cocina",
+  "price": 110,
+  "originalPrice": 0,
+  "cashPrice": 110,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "50–60 cm de largo",
+  "brand": "",
+  "description": "Barra de luz LED para bajo gabinete de cocina, cuerpo de aluminio con difusor, aprox. 50–60 cm. Funciona bien.",
+  "photos": [
+   "images/mv-46-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5e66b304-26c9-41a6-8979-062843ae6dfd"
+  },
+  "en": {
+   "title": "Under-cabinet LED light bar for the kitchen",
+   "description": "Under-cabinet kitchen LED light bar, aluminum body with diffuser, about 50–60 cm. Works well.",
+   "size": "50–60 cm long"
+  }
+ },
+ {
+  "code": "MV-47",
+  "title": "Lavadora Mabe 18 kg Aqua Saver Green blanca",
+  "price": 5220,
+  "originalPrice": 10399,
+  "cashPrice": 5220,
+  "delivery": 0,
+  "category": "Electrodomésticos",
+  "condition": "Buen estado",
+  "size": "18 kg · 68 x 68 x 112 cm",
+  "brand": "Mabe",
+  "description": "Lavadora automática Mabe de 18 kg, modelo LMA78113CBAB0 Aqua Saver Green, carga superior, color blanco. Funciona perfectamente, comprada en Home Depot en 2021. Se vende sola o en combo con la secadora de gas Mabe.",
+  "photos": [
+   "images/mv-47-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-704b0506-e96f-48e1-bbfe-0fd3f5cb1812"
+  },
+  "en": {
+   "title": "Mabe 18 kg Aqua Saver Green washer, white",
+   "description": "White Mabe 18 kg top-load automatic washer, model LMA78113CBAB0 Aqua Saver Green. Works perfectly, bought at Home Depot in 2021. Sold alone or as a combo with the Mabe gas dryer.",
+   "size": "18 kg · 68 x 68 x 112 cm"
+  }
+ },
+ {
+  "code": "MV-48",
+  "title": "Secadora de gas Mabe 20 kg blanca",
+  "price": 5220,
+  "originalPrice": 7500,
+  "cashPrice": 5220,
+  "delivery": 0,
+  "category": "Electrodomésticos",
+  "condition": "Buen estado",
+  "size": "20 kg · 68 x 72 x 107 cm aprox.",
+  "brand": "Mabe",
+  "description": "Secadora Mabe de gas de 20 kg en color blanco, comprada en Home Depot en 2021 junto con la lavadora. Funciona perfectamente. Se vende sola o en combo con la lavadora Mabe de 18 kg.",
+  "photos": [
+   "images/mv-48-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-eb40c344-3a51-4e4d-8560-6c2ef78c3dae"
+  },
+  "en": {
+   "title": "Mabe 20 kg gas dryer, white",
+   "description": "White Mabe 20 kg gas dryer, bought at Home Depot in 2021 together with the washer. Works perfectly. Sold alone or as a combo with the Mabe 18 kg washer.",
+   "size": "20 kg · about 68 x 72 x 107 cm"
+  }
+ },
+ {
+  "code": "MV-49",
+  "title": "Bote de basura chico con pedal, color crema",
+  "price": 60,
+  "originalPrice": 0,
+  "cashPrice": 60,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "3–5 L",
+  "brand": "",
+  "description": "Bote de basura pequeño con pedal, color crema con base negra, ideal para baño o recámara. Usado, funciona bien.",
+  "photos": [
+   "images/mv-49-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-127919b1-22f5-40d7-870f-16c00372e379"
+  },
+  "en": {
+   "title": "Small cream pedal trash can",
+   "description": "Small cream pedal trash can with a black base, great for a bathroom or bedroom. Used, works well.",
+   "size": "3–5 L"
+  }
+ },
+ {
+  "code": "MV-50",
+  "title": "Bote de basura de acero inoxidable con pedal 12 L",
+  "price": 130,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "12 L",
+  "brand": "",
+  "description": "Bote de basura redondo de acero inoxidable con pedal, aprox. 12 litros. Usado y en buen estado; la tapa tiene un par de calcomanías que se pueden quitar.",
+  "photos": [
+   "images/mv-50-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-00a002b4-719d-41b1-8b7e-f0dcc21d55a9"
+  },
+  "en": {
+   "title": "12 L stainless steel pedal trash can",
+   "description": "Round stainless steel pedal trash can, about 12 liters. Used, good condition; the lid has a couple of removable stickers.",
+   "size": "12 L"
+  }
+ },
+ {
+  "code": "MV-51",
+  "title": "Bote de basura cuadrado 5 L con pedal y cierre suave",
+  "price": 220,
+  "originalPrice": 499,
+  "cashPrice": 220,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "5 L",
+  "brand": "",
+  "description": "Bote de basura rectangular de 5 litros con pedal y tapa de cierre suave, ideal para baño. Usado, en buen estado.",
+  "photos": [
+   "images/mv-51-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-674353df-b411-49ae-bb19-b3c1cd1802cd"
+  },
+  "en": {
+   "title": "5 L square pedal trash can with soft close",
+   "description": "Rectangular 5-liter pedal trash can with soft-close lid, great for a bathroom. Used, good condition.",
+   "size": "5 L"
+  }
+ },
+ {
+  "code": "MV-52",
+  "title": "Buró IKEA MALM 2 cajones roble tinte blanco",
+  "price": 1050,
+  "originalPrice": 1799,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Recámara",
+  "condition": "Buen estado",
+  "size": "40 x 48 x 55 cm",
+  "brand": "IKEA",
+  "description": "Buró IKEA MALM de 2 cajones en chapa de roble tinte blanco, 40x55 cm. En buen estado; tengo dos iguales, $1,500 por el par.",
+  "photos": [
+   "images/mv-52-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-717d990b-5f1b-4729-9edf-453afd8d9d0d",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-03f2fdf9-dc74-4f88-8351-620fdd96ff19"
+  },
+  "en": {
+   "title": "IKEA MALM 2-drawer nightstand, white-stained oak",
+   "description": "IKEA MALM 2-drawer chest in white-stained oak veneer, 40 x 55 cm. Good condition; I have two matching ones, $1,500 for the pair.",
+   "size": "40 x 48 x 55 cm"
+  },
+  "qty": 2,
+  "allPrice": 1500
  },
  {
   "code": "MV-53",
@@ -545,6 +1389,182 @@
   }
  },
  {
+  "code": "MV-55",
+  "title": "Lámpara de mesa IKEA TÄRNABY antracita",
+  "price": 370,
+  "originalPrice": 999,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "25 cm de alto aprox.",
+  "brand": "IKEA",
+  "description": "Lámpara de mesa IKEA TÄRNABY color antracita con pantalla de vidrio transparente. Funciona perfecto, ideal para buró. No incluye foco.",
+  "photos": [
+   "images/mv-55-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4d4faae3-b0a7-436e-acf5-774a69fdad23"
+  },
+  "en": {
+   "title": "IKEA TÄRNABY table lamp, anthracite",
+   "description": "IKEA TÄRNABY table lamp in anthracite with a clear glass shade. Works perfectly, great for a nightstand. Bulb not included.",
+   "size": "About 25 cm tall"
+  },
+  "wasPrice": 530
+ },
+ {
+  "code": "MV-56",
+  "title": "Espejo de cuerpo completo arco marco negro",
+  "price": 580,
+  "originalPrice": 949,
+  "cashPrice": 580,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "50 x 145 cm aprox.",
+  "brand": "",
+  "description": "Espejo de cuerpo completo con forma de arco y marco metálico negro, aprox. 50x145 cm. En buen estado, sin manchas ni despostilladuras.",
+  "photos": [
+   "images/mv-56-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd2680fd-7ec2-4453-a165-4b881cae293c"
+  },
+  "en": {
+   "title": "Arched full-length mirror, black frame",
+   "description": "Arched full-length mirror with a black metal frame, about 50 x 145 cm. Good condition, no spots or chips.",
+   "size": "About 50 x 145 cm"
+  }
+ },
+ {
+  "code": "MV-57",
+  "title": "Baúl banca con almacenamiento negro vinipiel",
+  "price": 220,
+  "originalPrice": 413,
+  "cashPrice": 220,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "76 x 38 x 38 cm",
+  "brand": "",
+  "description": "Banca baúl plegable con almacenamiento, en vinipiel negra capitonada, aprox. 76x38x38 cm. Ideal al pie de la cama; en buen estado.",
+  "photos": [
+   "images/mv-57-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-9a1b6859-999e-4ef3-9a59-1c800e80fabc"
+  },
+  "en": {
+   "title": "Black faux-leather storage ottoman bench",
+   "description": "Folding storage ottoman bench in tufted black faux leather, about 76 x 38 x 38 cm. Perfect at the foot of the bed; good condition.",
+   "size": "76 x 38 x 38 cm"
+  }
+ },
+ {
+  "code": "MV-58",
+  "title": "Par de espejos dorados de pared con portavelas",
+  "price": 370,
+  "originalPrice": 0,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "20 x 40 cm aprox. c/u",
+  "brand": "",
+  "description": "Par de apliques de pared dorados con espejo en arco y portavelas de vidrio. Decorativos y en buen estado; se venden juntos.",
+  "photos": [
+   "images/mv-58-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1943af16-1a90-44e9-b19a-5ae78c3bae23"
+  },
+  "en": {
+   "title": "Pair of gold wall mirrors with candle holders",
+   "description": "Pair of gold wall sconces with arched mirrors and glass candle holders. Decorative and in good condition; sold together.",
+   "size": "About 20 x 40 cm each"
+  }
+ },
+ {
+  "code": "MV-59",
+  "title": "Cuadro decorativo en canvas aprox. 60x60 cm",
+  "price": 370,
+  "originalPrice": 999,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "60 x 60 cm",
+  "brand": "",
+  "description": "Cuadro decorativo impreso en canvas con bastidor, aprox. 60x60 cm. En buen estado, listo para colgar.",
+  "photos": [
+   "images/mv-59-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-29240fe9-5fe3-49d9-874f-04de22271a30"
+  },
+  "en": {
+   "title": "Decorative canvas print, about 60x60 cm",
+   "description": "Decorative printed canvas on a stretcher frame, about 60 x 60 cm. Good condition, ready to hang.",
+   "size": "60 x 60 cm"
+  }
+ },
+ {
+  "code": "MV-60",
+  "title": "Consola recibidor industrial patas X negras",
+  "price": 740,
+  "originalPrice": 1350,
+  "cashPrice": 740,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "70 x 35 x 75 cm aprox.",
+  "brand": "",
+  "description": "Mesa consola estilo industrial con patas metálicas negras en X y cubierta de madera oscura, aprox. 70x35 cm. Ideal para recibidor; en buen estado.",
+  "photos": [
+   "images/mv-60-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e5b24ce8-1a32-4c4a-8a30-17626acde6b9"
+  },
+  "en": {
+   "title": "Industrial entryway console with black X legs",
+   "description": "Industrial-style console table with black metal X legs and a dark wood top, about 70 x 35 cm. Great for an entryway; good condition.",
+   "size": "About 70 x 35 x 75 cm"
+  }
+ },
+ {
+  "code": "MV-61",
+  "title": "Espejo redondo IKEA STOCKHOLM 80 cm marco roble",
+  "price": 1260,
+  "originalPrice": 2499,
+  "cashPrice": 1260,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "Ø 80 cm",
+  "brand": "IKEA",
+  "description": "Espejo redondo IKEA STOCKHOLM de 80 cm con marco de chapa de roble. En muy buen estado; actualmente cuesta $2,499 nuevo.",
+  "photos": [
+   "images/mv-61-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-becdbfb8-3508-4759-a40b-03c48511d6de"
+  },
+  "en": {
+   "title": "IKEA STOCKHOLM 80 cm round mirror, oak frame",
+   "description": "IKEA STOCKHOLM 80 cm round mirror with oak veneer frame. Very good condition; it currently costs $2,499 new.",
+   "size": "Ø 80 cm"
+  }
+ },
+ {
   "code": "MV-62",
   "title": "Zapatera blanca con madera, 3 puertas y cajón",
   "price": 1100,
@@ -564,6 +1584,338 @@
    "title": "White and wood shoe cabinet, 3 doors and drawer",
    "description": "White and wood shoe cabinet / entryway unit with 3 doors, a drawer and an open bottom shelf, about 100 x 30 x 105 cm. Good condition.",
    "size": "About 100 x 30 x 105 cm"
+  }
+ },
+ {
+  "code": "MV-63",
+  "title": "Escritorio eléctrico de altura ajustable Radlove",
+  "price": 2090,
+  "originalPrice": 3780,
+  "cashPrice": 2090,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "140 x 60 cm aprox.",
+  "brand": "Radlove",
+  "description": "Escritorio eléctrico Radlove de altura ajustable, aprox. 140x60 cm, con control de memorias. Funciona perfecto para trabajar sentado o de pie.",
+  "photos": [
+   "images/mv-63-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac5fbceb-9204-490e-ad81-450eb9227120"
+  },
+  "en": {
+   "title": "Radlove electric height-adjustable desk",
+   "description": "Radlove electric height-adjustable desk, about 140 x 60 cm, with memory presets. Works perfectly for sitting or standing.",
+   "size": "About 140 x 60 cm"
+  }
+ },
+ {
+  "code": "MV-64",
+  "title": "Brazo doble para monitores con resorte de gas",
+  "price": 840,
+  "originalPrice": 1159,
+  "cashPrice": 840,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "2 monitores, VESA 75/100",
+  "brand": "",
+  "description": "Soporte de brazo doble para dos monitores con resorte de gas y montaje de pinza al escritorio, VESA 75/100. Funciona bien, se ajusta fácilmente.",
+  "photos": [
+   "images/mv-64-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-568a6ffc-a7af-4e7b-bd75-62c8b79a22a8"
+  },
+  "en": {
+   "title": "Dual monitor arm with gas springs",
+   "description": "Dual monitor arm with gas springs and desk clamp, VESA 75/100. Works well, easy to adjust.",
+   "size": "2 monitors, VESA 75/100"
+  }
+ },
+ {
+  "code": "MV-65",
+  "title": "Cajonera bajo escritorio blanca con madera",
+  "price": 170,
+  "originalPrice": 0,
+  "cashPrice": 170,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Con detalles de uso",
+  "size": "40 x 40 x 60 cm aprox.",
+  "brand": "",
+  "description": "Cajonera para debajo del escritorio en blanco con madera, con dos cajones y repisa abierta. A considerar: tiene una pata rota.",
+  "photos": [
+   "images/mv-65-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5299bd48-2471-4af1-bef8-65e49ac1aeec"
+  },
+  "en": {
+   "title": "White and wood under-desk drawer unit",
+   "description": "Under-desk drawer unit in white and wood, with two drawers and an open shelf. Note: one leg is broken.",
+   "size": "About 40 x 40 x 60 cm"
+  }
+ },
+ {
+  "code": "MV-66",
+  "title": "Monitor LG 27\" 4K UHD IPS 27UL500 blanco",
+  "price": 4700,
+  "originalPrice": 8099,
+  "cashPrice": 4700,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "27 pulgadas",
+  "brand": "LG",
+  "description": "Monitor LG 27UL500 de 27 pulgadas 4K UHD con panel IPS, HDR10 y FreeSync, entradas HDMI y DisplayPort. Funciona perfecto, sin pixeles muertos.",
+  "photos": [
+   "images/mv-66-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-18ca3ebb-0c75-499b-bc5f-fffe82a8e4df"
+  },
+  "en": {
+   "title": "LG 27\" 4K UHD IPS monitor 27UL500, white",
+   "description": "LG 27UL500 27-inch 4K UHD monitor with IPS panel, HDR10 and FreeSync, HDMI and DisplayPort inputs. Works perfectly, no dead pixels.",
+   "size": "27 inches"
+  }
+ },
+ {
+  "code": "MV-67",
+  "title": "Silla de oficina ergonómica de malla con cabecera",
+  "price": 320,
+  "originalPrice": 0,
+  "cashPrice": 320,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Con detalles de uso",
+  "size": "",
+  "brand": "",
+  "description": "Silla ergonómica de oficina con respaldo de malla, cabecera, brazos abatibles y base cromada con ruedas. Altura ajustable. A considerar: un tornillo está zafado, por lo que el reclinable no se detiene bien.",
+  "photos": [
+   "images/mv-67-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4c8520e2-c8ba-4406-9882-cd5165d9abaa"
+  },
+  "en": {
+   "title": "Ergonomic mesh office chair with headrest",
+   "description": "Ergonomic office chair with mesh back, headrest, flip-up arms and chrome base with casters. Adjustable height. Note: one screw is loose, so the recline doesn't lock well."
+  }
+ },
+ {
+  "code": "MV-68",
+  "title": "Librero IKEA KALLAX 2x2 blanco 77x77 cm",
+  "price": 790,
+  "originalPrice": 1299,
+  "cashPrice": 790,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "77 x 39 x 77 cm",
+  "brand": "IKEA",
+  "description": "Librero/organizador IKEA KALLAX de 4 cubos en color blanco, 77 x 39 x 77 cm. En buen estado, sin daños visibles; ideal para canastas o libros. Se entrega armado.",
+  "photos": [
+   "images/mv-68-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3ed949d5-c210-4713-aac7-7d2609f06e04"
+  },
+  "en": {
+   "title": "IKEA KALLAX 2x2 shelf, white, 77x77 cm",
+   "description": "White IKEA KALLAX 4-cube shelving unit, 77 x 39 x 77 cm. Good condition, no visible damage; great for baskets or books. Handed over assembled.",
+   "size": "77 x 39 x 77 cm"
+  }
+ },
+ {
+  "code": "MV-69",
+  "title": "Lámpara de mesa hongo naranja estilo retro",
+  "price": 130,
+  "originalPrice": 650,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Ø 34 x 27 cm aprox.",
+  "brand": "",
+  "description": "Lámpara de mesa tipo hongo color naranja, estilo retro de los 70 (réplica estilo Nesso). Aprox. 34 cm de diámetro x 27 cm de alto. Funciona perfecto, en buen estado.",
+  "photos": [
+   "images/mv-69-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-57a4e1a9-1344-4ca7-a9d4-c1eae5c93f79"
+  },
+  "en": {
+   "title": "Retro orange mushroom table lamp",
+   "description": "Orange mushroom table lamp in a '70s retro style (Nesso-style replica). About 34 cm diameter x 27 cm tall. Works perfectly, good condition.",
+   "size": "About Ø 34 x 27 cm"
+  }
+ },
+ {
+  "code": "MV-70",
+  "title": "Repisa flotante negra tipo escalón",
+  "price": 110,
+  "originalPrice": 0,
+  "cashPrice": 110,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "60 x 15 x 15 cm aprox.",
+  "brand": "",
+  "description": "Repisa flotante de pared color negro tipo escalón, comprada en Mercado Libre. Hay 2 disponibles, en buen estado. Precio por pieza.",
+  "photos": [
+   "images/mv-70-1.jpg",
+   "images/mv-70-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-0cc0c7ee-f5b5-4e6e-aaa9-d7a34b9d9802",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-96b17816-cb22-4b70-b1ae-0fe0c9ea54cf"
+  },
+  "en": {
+   "title": "Black step-style floating shelf",
+   "description": "Black step-style floating wall shelf from Mercado Libre. 2 available, good condition. Price is per piece.",
+   "size": "About 60 x 15 x 15 cm"
+  },
+  "qty": 2,
+  "allPrice": 220
+ },
+ {
+  "code": "MV-71",
+  "title": "Cuadro enmarcado La Coronación de Napoleón (David)",
+  "price": 1050,
+  "originalPrice": 2500,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "100 x 70 cm aprox.",
+  "brand": "",
+  "description": "Reproducción de 'La Coronación de Napoleón' de Jacques-Louis David con marco hecho a la medida en tono plata/champaña. Aprox. 100 x 70 cm. En buen estado, listo para colgar.",
+  "photos": [
+   "images/mv-71-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-95b32ad9-f9f5-484c-84e2-c5e09ceee1f2"
+  },
+  "en": {
+   "title": "Framed print: The Coronation of Napoleon (David)",
+   "description": "Reproduction of Jacques-Louis David's 'The Coronation of Napoleon' in a custom silver/champagne frame. About 100 x 70 cm. Good condition, ready to hang.",
+   "size": "About 100 x 70 cm"
+  }
+ },
+ {
+  "code": "MV-72",
+  "title": "Cuadro enmarcado Las Bodas de Caná (Veronese)",
+  "price": 1050,
+  "originalPrice": 2500,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "100 x 70 cm aprox.",
+  "brand": "",
+  "description": "Reproducción de 'Las Bodas de Caná' de Paolo Veronese con marco de madera hecho a la medida en tono vino oscuro. Aprox. 100 x 70 cm. En buen estado, listo para colgar.",
+  "photos": [
+   "images/mv-72-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-04537b30-95ed-4ef1-8fc7-5c85cde79dc9"
+  },
+  "en": {
+   "title": "Framed print: The Wedding at Cana (Veronese)",
+   "description": "Reproduction of Paolo Veronese's 'The Wedding at Cana' in a custom dark wine-colored wood frame. About 100 x 70 cm. Good condition, ready to hang.",
+   "size": "About 100 x 70 cm"
+  }
+ },
+ {
+  "code": "MV-73",
+  "title": "Cuadros pequeños enmarcados: Catedral de Oaxaca y ajolote",
+  "price": 1570,
+  "originalPrice": 3500,
+  "cashPrice": 1570,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "40 x 30 cm aprox. c/u",
+  "brand": "",
+  "description": "Láminas enmarcadas: 'Catedral de Oaxaca' de José María Velasco (marco negro) y lámina científica de ajolote (marco de madera natural). Aprox. 40 x 30 cm cada una. En buen estado. Precio por pieza.",
+  "photos": [
+   "images/mv-73-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-27684d95-7014-4274-a671-2abe99ab3aa4",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-eee89fa9-7471-4d5d-8372-711eae0761ce"
+  },
+  "en": {
+   "title": "Small framed prints: Oaxaca Cathedral and axolotl",
+   "description": "Framed prints: 'Oaxaca Cathedral' by José María Velasco (black frame) and a scientific axolotl illustration (natural wood frame). About 40 x 30 cm each. Good condition. Price is per piece.",
+   "size": "About 40 x 30 cm each"
+  },
+  "qty": 2,
+  "allPrice": 3140
+ },
+ {
+  "code": "MV-74",
+  "title": "Cajonera angosta MU:4LIFE 4 cajones gris",
+  "price": 150,
+  "originalPrice": 1099,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "20 x 48 x 75 cm",
+  "brand": "MU:4LIFE",
+  "description": "Cajonera estrecha MU:4LIFE con 4 cajones de tela gris claro y estructura metálica blanca, aprox. 20 x 48 x 75 cm. Ideal para baño o espacios angostos. En buen estado.",
+  "photos": [
+   "images/mv-74-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-37771bcb-1342-4c70-8fd3-72429a5753d7"
+  },
+  "en": {
+   "title": "MU:4LIFE narrow 4-drawer organizer, gray",
+   "description": "Narrow MU:4LIFE organizer with 4 light gray fabric drawers and a white metal frame, about 20 x 48 x 75 cm. Great for bathrooms or tight spaces. Good condition.",
+   "size": "20 x 48 x 75 cm"
+  },
+  "wasPrice": 370
+ },
+ {
+  "code": "MV-75",
+  "title": "Cajas organizadoras de zapatos transparentes apilables",
+  "price": 40,
+  "originalPrice": 0,
+  "cashPrice": 40,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "33 x 23 x 14 cm c/u",
+  "brand": "",
+  "description": "Cajas para zapatos apilables de plástico transparente con puerta frontal y marco blanco, aprox. 33 x 23 x 14 cm cada una. En buen estado. Precio por caja.",
+  "photos": [
+   "images/mv-75-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-85409395-8508-4e46-b576-db8a588bb4ce"
+  },
+  "en": {
+   "title": "Clear stackable shoe boxes",
+   "description": "Stackable clear plastic shoe boxes with front door and white frame, about 33 x 23 x 14 cm each. Good condition. Price is per box.",
+   "size": "33 x 23 x 14 cm each"
   }
  },
  {
@@ -701,6 +2053,231 @@
   }
  },
  {
+  "code": "MV-81",
+  "title": "Soporte para plantas IKEA SATSUMAS bambú 78 cm",
+  "price": 530,
+  "originalPrice": 1199,
+  "cashPrice": 530,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "36 x 33 x 78 cm",
+  "brand": "IKEA",
+  "description": "Soporte para plantas IKEA SATSUMAS de bambú con 3 bandejas blancas, 78 cm de alto. En buen estado. No incluye las plantas ni macetas.",
+  "photos": [
+   "images/mv-81-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8be41b85-1b1c-42f5-9d91-b371b730646c"
+  },
+  "en": {
+   "title": "IKEA SATSUMAS bamboo plant stand, 78 cm",
+   "description": "IKEA SATSUMAS bamboo plant stand with 3 white trays, 78 cm tall. Good condition. Plants and pots not included.",
+   "size": "36 x 33 x 78 cm"
+  }
+ },
+ {
+  "code": "MV-82",
+  "title": "Organizador de baño 2 niveles dorado y negro",
+  "price": 110,
+  "originalPrice": 0,
+  "cashPrice": 110,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "32 x 22 x 35 cm",
+  "brand": "",
+  "description": "Organizador de encimera de 2 niveles con estructura metálica dorada y bandejas negras, aprox. 32 x 22 x 35 cm. Ideal para baño o tocador. En buen estado.",
+  "photos": [
+   "images/mv-82-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-62c216c9-2c6c-45e7-8e76-104ed57ad23e"
+  },
+  "en": {
+   "title": "2-tier gold and black bathroom organizer",
+   "description": "Two-tier countertop organizer with a gold metal frame and black trays, about 32 x 22 x 35 cm. Great for a bathroom or vanity. Good condition.",
+   "size": "32 x 22 x 35 cm"
+  }
+ },
+ {
+  "code": "MV-83",
+  "title": "Juego de balcón: mesa redonda de vidrio + 4 sillas plegables",
+  "price": 1260,
+  "originalPrice": 3599,
+  "cashPrice": 1260,
+  "delivery": 0,
+  "category": "Muebles",
+  "condition": "Buen estado",
+  "size": "Mesa Ø 70 x 72 cm aprox.",
+  "brand": "",
+  "description": "Mesa redonda para exterior con cubierta de vidrio templado texturizado y patas de acero negro, aprox. 70 cm de diámetro, con 4 sillas plegables de malla. Usado en balcón techado, en buen estado.",
+  "photos": [
+   "images/mv-83-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-57859469-6303-4f10-abe2-f21c5dccd295"
+  },
+  "en": {
+   "title": "Balcony set: round glass table + 4 folding chairs",
+   "description": "Round outdoor table with textured tempered glass top and black steel legs, about 70 cm diameter, with 4 folding mesh chairs. Used on a covered balcony, good condition.",
+   "size": "Table about Ø 70 x 72 cm"
+  }
+ },
+ {
+  "code": "MV-84",
+  "title": "Google Nest Wifi router malla AC2200 (2a gen)",
+  "price": 1050,
+  "originalPrice": 2155,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "Ø 11 x 9 cm",
+  "brand": "Google",
+  "description": "Router Google Nest Wifi de 2a generación (AC2200, sistema de malla), funciona con la app Google Home. En buen estado, incluye eliminador. Precio por pieza.",
+  "photos": [
+   "images/mv-84-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a1f0d3f0-fd45-40c5-b16b-145105cf7b45"
+  },
+  "en": {
+   "title": "Google Nest Wifi AC2200 mesh router (2nd gen)",
+   "description": "2nd-gen Google Nest Wifi router (AC2200 mesh system), works with the Google Home app. Good condition, power adapter included. Price is per piece.",
+   "size": "Ø 11 x 9 cm"
+  }
+ },
+ {
+  "code": "MV-85",
+  "title": "Difusor de aromas profesional sin agua Bluetooth",
+  "price": 370,
+  "originalPrice": 849,
+  "cashPrice": 370,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "22 x 9 x 32 cm aprox.",
+  "brand": "",
+  "description": "Difusor de aceites esenciales por nebulización (sin agua), control por app Bluetooth, para pared o mesa, con botella de 400 ml. Aromatiza espacios grandes tipo hotel. Funciona perfecto.",
+  "photos": [
+   "images/mv-85-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-96ef491f-1caa-43cb-91b4-fabe44af2870"
+  },
+  "en": {
+   "title": "Professional waterless Bluetooth scent diffuser",
+   "description": "Waterless nebulizing essential oil diffuser with Bluetooth app control, wall or table mount, 400 ml bottle. Scents large, hotel-style spaces. Works perfectly.",
+   "size": "About 22 x 9 x 32 cm"
+  }
+ },
+ {
+  "code": "MV-86",
+  "title": "Teléfono inalámbrico AEGTVA con identificador",
+  "price": 270,
+  "originalPrice": 498,
+  "cashPrice": 270,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "",
+  "brand": "AEGTVA",
+  "description": "Teléfono inalámbrico para casa u oficina marca AEGTVA, con identificador de llamadas, bloqueo de llamadas y agenda de 50 números. Comprado en abril 2026, como nuevo. Incluye base y eliminador.",
+  "photos": [
+   "images/mv-86-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-70005732-dd46-4cd1-bfae-597fa597ee10"
+  },
+  "en": {
+   "title": "AEGTVA cordless phone with caller ID",
+   "description": "AEGTVA cordless phone for home or office with caller ID, call blocking and a 50-number phonebook. Bought April 2026, like new. Base and power adapter included."
+  }
+ },
+ {
+  "code": "MV-87",
+  "title": "Cámara exterior Tapo TC41 360° Wi-Fi visión color",
+  "price": 690,
+  "originalPrice": 999,
+  "cashPrice": 690,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "",
+  "brand": "TP-Link Tapo",
+  "description": "Cámara de seguridad exterior TP-Link Tapo TC41, giratoria 360°, resolución 2K (3MP), visión nocturna a color, audio bidireccional, IP65. Comprada en marzo 2026, como nueva; incluye soporte de pared y eliminador.",
+  "photos": [
+   "images/mv-87-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-96ab6f22-f5bc-41e3-b328-bf8045ae2b7d"
+  },
+  "en": {
+   "title": "Tapo TC41 outdoor 360° Wi-Fi camera, color night vision",
+   "description": "TP-Link Tapo TC41 outdoor security camera, 360° pan, 2K (3MP), color night vision, two-way audio, IP65. Bought March 2026, like new; wall mount and power adapter included."
+  }
+ },
+ {
+  "code": "MV-88",
+  "title": "Cámara interior Tapo TC74 5MP giratoria Wi-Fi",
+  "price": 580,
+  "originalPrice": 899,
+  "cashPrice": 580,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "",
+  "brand": "TP-Link Tapo",
+  "description": "Cámara de seguridad interior TP-Link Tapo TC74, resolución 5MP (3K), giratoria 360°, detección por IA de personas y mascotas, visión nocturna y audio bidireccional. Comprada en marzo 2026, como nueva. Incluye eliminador.",
+  "photos": [
+   "images/mv-88-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b610d86e-c045-4ef1-8205-395e302b6de7"
+  },
+  "en": {
+   "title": "Tapo TC74 5MP indoor pan Wi-Fi camera",
+   "description": "TP-Link Tapo TC74 indoor security camera, 5MP (3K), 360° pan, AI person and pet detection, night vision and two-way audio. Bought March 2026, like new. Power adapter included."
+  }
+ },
+ {
+  "code": "MV-89",
+  "title": "Charola dorada redonda IKEA GLATTIS 38 cm",
+  "price": 270,
+  "originalPrice": 599,
+  "cashPrice": 270,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "Ø 38 cm",
+  "brand": "IKEA",
+  "description": "Charola decorativa redonda IKEA GLATTIS color latón/dorado, 38 cm de diámetro. En buen estado. Hay 2 disponibles; se venden por pieza o juntas.",
+  "photos": [
+   "images/mv-89-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e9ee0928-84d5-4a4c-bb2c-b75963c82ea4",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1a0d444d-221f-484d-8e16-a82864bf95b1"
+  },
+  "en": {
+   "title": "IKEA GLATTIS 38 cm round gold tray",
+   "description": "IKEA GLATTIS round decorative tray in brass/gold, 38 cm diameter. Good condition. 2 available; sold individually or together.",
+   "size": "Ø 38 cm"
+  },
+  "qty": 2,
+  "allPrice": 540
+ },
+ {
   "code": "MV-91",
   "title": "Bote de basura NINESTARS 50 L acero inox (sensor no funciona)",
   "price": 200,
@@ -777,31 +2354,6 @@
    "title": "Sand-colored upholstered full/double headboard",
    "size": "Full/double",
    "description": "Upholstered headboard for a full/double (matrimonial) bed in sand-colored fabric. Used, good condition, no tears. The mattress and box spring in the photos are sold separately (MV-106)."
-  }
- },
- {
-  "code": "MV-61",
-  "title": "Espejo redondo IKEA STOCKHOLM 80 cm marco roble",
-  "price": 1260,
-  "originalPrice": 2499,
-  "cashPrice": 1260,
-  "delivery": 0,
-  "category": "Decoración",
-  "condition": "Buen estado",
-  "size": "Ø 80 cm",
-  "brand": "IKEA",
-  "description": "Espejo redondo IKEA STOCKHOLM de 80 cm con marco de chapa de roble. En muy buen estado; actualmente cuesta $2,499 nuevo.",
-  "photos": [
-   "images/mv-61-1.jpg"
-  ],
-  "status": "disponible",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-becdbfb8-3508-4759-a40b-03c48511d6de"
-  },
-  "en": {
-   "title": "IKEA STOCKHOLM 80 cm round mirror, oak frame",
-   "description": "IKEA STOCKHOLM 80 cm round mirror with oak veneer frame. Very good condition; it currently costs $2,499 new.",
-   "size": "Ø 80 cm"
   }
  },
  {
@@ -1131,6 +2683,36 @@
   }
  },
  {
+  "code": "MV-107",
+  "title": "Estantes flotantes negros (juego de 5)",
+  "price": 220,
+  "originalPrice": 333,
+  "cashPrice": 220,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "Aprox. 60–90 cm",
+  "brand": "",
+  "description": "Juego de 5 estantes/repisas flotantes negros, comprados en Home Depot. 3 estaban en la recámara y 2 (más largas) en el baño. En buen estado. Precio por pieza; también puedes llevarte las 5.",
+  "photos": [
+   "images/mv-107-1.jpg",
+   "images/mv-107-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3648dc9f-48b6-4eea-830a-646104196014",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d46b781f-cf1f-4ca4-87cc-5854dd527ab3"
+  },
+  "en": {
+   "title": "Black floating shelves (set of 5)",
+   "condition": "Good condition",
+   "size": "About 60–90 cm",
+   "description": "Set of 5 black floating wall shelves from Home Depot. 3 were in the bedroom and 2 (longer) in the bathroom. Good condition. Price is per piece; you can also take all 5."
+  },
+  "qty": 5,
+  "allPrice": 1100
+ },
+ {
   "code": "MV-108",
   "title": "Cama King Size: colchón Spring Air Atlantic + box",
   "price": 15640,
@@ -1159,6 +2741,261 @@
   "wasPrice": 17730
  },
  {
+  "code": "MV-109",
+  "title": "Comedero automático con cámara y app WiFi para gato",
+  "price": 640,
+  "originalPrice": 0,
+  "cashPrice": 640,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "Tolva aprox. 6 L",
+  "brand": "",
+  "description": "Comedero automático con cámara, micrófono y app WiFi: programas horarios y porciones y ves a tu mascota desde el celular. Tolva grande y plato de acero inoxidable desmontable. Lo uso todos los días con mi gato; en buen estado.",
+  "photos": [
+   "images/mv-109-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e0a303e9-eefe-4fa9-a371-bafea3d5d867"
+  },
+  "en": {
+   "title": "Automatic cat feeder with camera and Wi-Fi app",
+   "size": "About 6 L hopper",
+   "description": "Automatic feeder with camera, microphone and Wi-Fi app: schedule meals and portions and watch your pet from your phone. Large hopper and removable stainless-steel bowl. In daily use with my cat; good condition."
+  }
+ },
+ {
+  "code": "MV-110",
+  "title": "Sistema WiFi en malla Tenda Nova MW6 (3 piezas), nuevo sellado",
+  "price": 1260,
+  "originalPrice": 2099,
+  "cashPrice": 1260,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Nuevo, caja sellada",
+  "size": "3 nodos",
+  "brand": "Tenda",
+  "description": "Sistema WiFi en malla Tenda Nova MW6 AC1200 de doble banda con 3 nodos; cubre hasta unos 300 m² y se configura con la app Tenda WiFi. Nuevo en su caja sellada, con el sello de garantía Tenda México de 2 años.",
+  "photos": [
+   "images/mv-110-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-ac5fd707-f816-4cf3-8a32-f28426f767b1"
+  },
+  "en": {
+   "title": "Tenda Nova MW6 mesh Wi-Fi system (3-pack), new sealed",
+   "size": "3 nodes",
+   "description": "Tenda Nova MW6 AC1200 dual-band mesh Wi-Fi system with 3 nodes; covers up to about 300 m² and sets up with the Tenda WiFi app. New in its sealed box, with the Tenda Mexico 2-year warranty seal."
+  }
+ },
+ {
+  "code": "MV-111",
+  "title": "Par de repisas colgantes de madera con cuerda",
+  "price": 270,
+  "originalPrice": 0,
+  "cashPrice": 270,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Dos repisas de madera de pino que cuelgan de la pared con cuerda de algodón trenzada, estilo boho. Precio por el par. Las plantas y adornos no se incluyen.",
+  "photos": [
+   "images/mv-111-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d4ae4eb5-6b6b-4255-a36b-d20e3539dc6f"
+  },
+  "en": {
+   "title": "Pair of rope-hung wooden wall shelves",
+   "size": "",
+   "description": "Two pine wood shelves that hang from the wall on braided cotton rope, boho style. Price is for the pair. Plants and decor not included."
+  }
+ },
+ {
+  "code": "MV-112",
+  "title": "Base de aluminio Poltcto con cargador MagSafe de Apple",
+  "price": 430,
+  "originalPrice": 0,
+  "cashPrice": 430,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Poltcto / Apple",
+  "description": "Base de escritorio de aluminio Poltcto con el cargador MagSafe original de Apple incluido, con su cable. Pegas el iPhone y carga de forma inalámbrica, de pie o acostado. En buen estado.",
+  "photos": [
+   "images/mv-112-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-824c9215-59de-4113-ba87-258e72c14ffd"
+  },
+  "en": {
+   "title": "Poltcto aluminum stand with Apple MagSafe charger",
+   "size": "",
+   "description": "Poltcto aluminum desk stand with the original Apple MagSafe charger and its cable included. Snap your iPhone on and it charges wirelessly, upright or sideways. Good condition."
+  }
+ },
+ {
+  "code": "MV-113",
+  "title": "Cuenco decorativo de cerámica con pie y borde ondulado",
+  "price": 170,
+  "originalPrice": 0,
+  "cashPrice": 170,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Cuenco/frutero decorativo de cerámica color arena con base alta y borde ondulado, acabado mate texturizado. En buen estado.",
+  "photos": [
+   "images/mv-113-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a161b10d-d925-48ee-bea1-02004ec25080"
+  },
+  "en": {
+   "title": "Footed ceramic decorative bowl with scalloped rim",
+   "size": "",
+   "description": "Sand-colored ceramic decorative bowl with a tall foot and scalloped rim, textured matte finish. Good condition."
+  }
+ },
+ {
+  "code": "MV-114",
+  "title": "Portavelas dorados geométricos con vaso de vidrio",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 50,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Portavelas de metal dorado con diseño geométrico y vaso de vidrio, para velas tipo tealight. Hay 4. Precio por pieza; los 4 por $160 en efectivo.",
+  "photos": [
+   "images/mv-114-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2c0a2c08-874b-478e-a921-a896b14aacba",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d3ebba85-a3da-4c13-b3e5-32332bf322c7"
+  },
+  "en": {
+   "title": "Gold geometric tealight holders with glass",
+   "size": "",
+   "description": "Gold metal geometric tealight holders with a glass cup. 4 available. Price is per piece; all 4 for $160 cash."
+  },
+  "qty": 4,
+  "allPrice": 200,
+  "wasPrice": 90
+ },
+ {
+  "code": "MV-115",
+  "title": "Florero grande de vidrio tipo reloj de arena",
+  "price": 130,
+  "originalPrice": 0,
+  "cashPrice": 130,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Florero alto de vidrio transparente con forma de reloj de arena y base gruesa. En buen estado.",
+  "photos": [
+   "images/mv-115-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-6c04e1cf-f779-46e6-a39d-07246d422365"
+  },
+  "en": {
+   "title": "Large hourglass glass vase",
+   "size": "",
+   "description": "Tall clear glass vase in an hourglass shape with a thick base. Good condition."
+  }
+ },
+ {
+  "code": "MV-116",
+  "title": "Soporte para audífonos Lamicall blanco",
+  "price": 220,
+  "originalPrice": 0,
+  "cashPrice": 220,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Lamicall",
+  "description": "Soporte de escritorio para audífonos de diadema marca Lamicall, color blanco, con base redonda de metal. En buen estado.",
+  "photos": [
+   "images/mv-116-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-528cc070-b840-4ce0-a440-c856fce2765c"
+  },
+  "en": {
+   "title": "Lamicall headphone stand, white",
+   "size": "",
+   "description": "Lamicall desk stand for over-ear headphones, white, with a round metal base. Good condition."
+  }
+ },
+ {
+  "code": "MV-117",
+  "title": "Lámpara de esquina LED RGB con control y app WiFi (2a pieza)",
+  "price": 240,
+  "originalPrice": 530,
+  "cashPrice": 240,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Alto 150 cm",
+  "brand": "",
+  "description": "Lámpara de pie LED RGB para esquina, cambia de colores, con control remoto y app WiFi. Altura aprox. 150 cm. Tenía dos iguales: una ya se vendió y esta es la otra. Funciona perfecto.",
+  "photos": [
+   "images/mv-117-1.jpg",
+   "images/mv-10-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-e5ee5601-545a-491b-a03c-ec2dc4f78384"
+  },
+  "en": {
+   "title": "RGB LED corner lamp with remote and Wi-Fi app (2nd one)",
+   "size": "150 cm tall",
+   "description": "Color-changing RGB LED corner floor lamp with remote control and Wi-Fi app. About 150 cm tall. I had two of these: one already sold and this is the other. Works perfectly."
+  }
+ },
+ {
+  "code": "MV-118",
+  "title": "Serie de luces para exterior con focos tipo vintage",
+  "price": 320,
+  "originalPrice": 0,
+  "cashPrice": 320,
+  "delivery": 0,
+  "category": "Iluminación",
+  "condition": "Buen estado",
+  "size": "Aprox. 15 m",
+  "brand": "",
+  "description": "Serie de luces de luz cálida con focos tipo vintage, para exterior. Es la que está en el barandal del balcón (aprox. 15 m). En buen estado.",
+  "photos": [
+   "images/mv-118-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b47c13e9-48f0-4c41-858f-00f4a171062d"
+  },
+  "en": {
+   "title": "Outdoor string lights with vintage-style bulbs",
+   "size": "About 15 m",
+   "description": "Warm-white outdoor string lights with vintage-style bulbs. It's the one on my balcony railing (about 15 m). Good condition."
+  }
+ },
+ {
   "code": "MV-119",
   "title": "Pantalla Samsung 65\" Smart TV 3D con control por gestos (UN65F8000)",
   "price": 4700,
@@ -1184,307 +3021,543 @@
   }
  },
  {
-  "code": "MV-02",
-  "title": "Sala esquinera gris claro con chaise, capitonada",
-  "price": 6260,
-  "originalPrice": 8500,
-  "cashPrice": 6260,
-  "delivery": 0,
-  "category": "Muebles",
-  "condition": "Buen estado",
-  "size": "230 x 160 cm",
-  "brand": "",
-  "description": "Sala en L color gris claro con chaise y respaldo capitonado, patas de madera. Mide aprox. 230 x 160 cm. En buen estado, sin roturas visibles; se entrega tal cual con sus cojines.",
-  "photos": [
-   "images/mv-02-1.jpg"
-  ],
-  "status": "oferta",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c5036175-b40d-4208-ae9f-42ae974e1f04"
-  },
-  "en": {
-   "title": "Light gray tufted corner sofa with chaise",
-   "description": "Light gray L-shaped sofa with chaise, tufted back and wooden legs. About 230 x 160 cm. Good condition, no visible tears; sold as is with its cushions.",
-   "size": "230 x 160 cm"
-  },
-  "lockPay": true
- },
- {
-  "code": "MV-07",
-  "title": "Tocadiscos Sony PS-LX310BT Bluetooth automático",
-  "price": 2300,
-  "originalPrice": 4200,
-  "cashPrice": 2300,
-  "delivery": 0,
-  "category": "Electrónica",
-  "condition": "Como nuevo",
-  "size": "43 x 37 x 11 cm",
-  "brand": "Sony",
-  "description": "Tocadiscos Sony PS-LX310BT con Bluetooth, automático, con preamplificador integrado y tapa acrílica. Funciona perfecto; se conecta a bocinas o audífonos Bluetooth. Incluye eliminador.",
-  "photos": [
-   "images/mv-07-1.jpg"
-  ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c3719e68-5733-429c-9eb5-d84eadb559e4"
-  },
-  "en": {
-   "title": "Sony PS-LX310BT automatic Bluetooth turntable",
-   "description": "Sony PS-LX310BT automatic turntable with Bluetooth, built-in preamp and acrylic dust cover. Works perfectly; pairs with Bluetooth speakers or headphones. Power adapter included.",
-   "size": "43 x 37 x 11 cm"
-  }
- },
- {
-  "code": "MV-08",
-  "title": "Bocina Sonos Roam 2 negra, WiFi + Bluetooth",
-  "price": 1050,
-  "originalPrice": 3699,
-  "cashPrice": 1050,
-  "delivery": 0,
-  "category": "Electrónica",
-  "condition": "Como nuevo",
-  "size": "17 x 6 x 6 cm",
-  "brand": "Sonos",
-  "description": "Bocina portátil Sonos Roam 2 color negro, WiFi y Bluetooth, AirPlay 2, resistente al agua IP67. En muy buen estado. Se entrega restablecida de fábrica con cable USB-C.",
-  "photos": [
-   "images/mv-08-1.jpg"
-  ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-dc85a576-74fa-456a-a116-0b10456b6e29"
-  },
-  "en": {
-   "title": "Sonos Roam 2 speaker, black, Wi-Fi + Bluetooth",
-   "description": "Black Sonos Roam 2 portable speaker: Wi-Fi and Bluetooth, AirPlay 2, IP67 waterproof. Very good condition. Factory reset, with USB-C cable.",
-   "size": "17 x 6 x 6 cm"
-  }
- },
- {
-  "code": "MV-10",
-  "title": "Lámpara de esquina LED RGB con control y app WiFi",
-  "price": 240,
-  "originalPrice": 530,
-  "cashPrice": 240,
-  "delivery": 0,
-  "category": "Iluminación",
-  "condition": "Buen estado",
-  "size": "Alto 150 cm",
-  "brand": "",
-  "description": "Lámpara de pie LED RGB para esquina, cambia de colores, con control remoto y app WiFi. Altura aprox. 150 cm. Funciona perfecto.",
-  "photos": [
-   "images/mv-10-1.jpg"
-  ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-31288fce-6488-4559-b8f8-6dcecbcda264"
-  },
-  "en": {
-   "title": "RGB LED corner lamp with remote and Wi-Fi app",
-   "description": "Color-changing RGB LED corner floor lamp with remote control and Wi-Fi app. About 150 cm tall. Works perfectly.",
-   "size": "150 cm tall"
-  },
-  "wasPrice": 270
- },
- {
-  "code": "MV-13",
-  "title": "Espejo de cuerpo completo en arco Antok 180 x 71 cm",
-  "price": 1260,
-  "originalPrice": 3438,
-  "cashPrice": 1260,
-  "delivery": 0,
-  "category": "Decoración",
-  "condition": "Buen estado",
-  "size": "180 x 71 cm",
-  "brand": "Antok",
-  "description": "Espejo de cuerpo completo Antok en forma de arco, 180 x 71 cm, con marco delgado de aluminio y vidrio HD con respaldo de seguridad. Se puede colgar o recargar en la pared. En buen estado, sin manchas ni despostilladuras.",
-  "photos": [
-   "images/mv-13-1.jpg"
-  ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-cb38bf2b-bc49-4db4-ade8-73322c0eb846"
-  },
-  "en": {
-   "title": "Antok arched full-length mirror 180 x 71 cm",
-   "description": "Antok arched full-length mirror, 180 x 71 cm, thin aluminum frame and HD glass with safety backing. Hang it or lean it against the wall. Good condition, no spots or chips.",
-   "size": "180 x 71 cm"
-  }
- },
- {
-  "code": "MV-28",
-  "title": "Mesa de comedor rústica de madera oscura con patas en X, para 6",
-  "price": 5220,
+  "code": "MV-120",
+  "title": "Juego de copas para vino, champaña y martini (6 a 8)",
+  "price": 300,
   "originalPrice": 0,
-  "cashPrice": 5220,
-  "delivery": 0,
-  "category": "Muebles",
-  "condition": "Buen estado",
-  "size": "180–200 x 90 x 76 cm aprox.",
-  "brand": "",
-  "description": "Mesa de comedor de madera estilo rústico en tono oscuro con patas cruzadas en X, para 6 personas (aprox. 180–200 x 90 cm). En buen estado con el desgaste normal de uso. Las sillas grises estilo Eames se venden por separado.",
-  "photos": [
-   "images/mv-28-1.jpg"
-  ],
-  "status": "oferta",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2b4f992e-9aed-43fd-a8d2-773922c128cd"
-  },
-  "en": {
-   "title": "Rustic dark wood dining table with X legs, seats 6",
-   "description": "Rustic dark wood dining table with crossed X legs, seats 6 (about 180–200 x 90 cm). Good condition with normal wear. The gray Eames-style chairs are sold separately.",
-   "size": "About 180–200 x 90 x 76 cm"
-  },
-  "lockPay": true
- },
- {
-  "code": "MV-31",
-  "title": "Aparador negro acanalado Merax 121 cm",
-  "price": 2930,
-  "originalPrice": 0,
-  "cashPrice": 2930,
-  "delivery": 0,
-  "category": "Muebles",
-  "condition": "Con detalles de uso",
-  "size": "121 x 42 x 76 cm",
-  "brand": "Merax",
-  "description": "Aparador/buffet marca Merax en negro con frente curvo acanalado y estantes ajustables, de 121 x 42 x 76 cm. A considerar: tiene detalles en la pintura y pequeños raspones en las puntas de las patas. Muy buen espacio de guardado para comedor o sala.",
-  "photos": [
-   "images/mv-31-1.jpg"
-  ],
-  "status": "oferta",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-b859563a-a203-463d-b6b1-96b675b060aa"
-  },
-  "en": {
-   "title": "Merax black fluted sideboard, 121 cm",
-   "description": "Black Merax sideboard/buffet with a curved fluted front and adjustable shelves, 121 x 42 x 76 cm. Note: some paint marks and small scuffs on the leg tips. Lots of storage for a dining or living room.",
-   "size": "121 x 42 x 76 cm"
-  },
-  "lockPay": true
- },
- {
-  "code": "MV-38",
-  "title": "Freidora de aire Instant Vortex 6 qt (5.7 L)",
-  "price": 630,
-  "originalPrice": 1925,
-  "cashPrice": 630,
+  "cashPrice": 300,
   "delivery": 0,
   "category": "Cocina",
   "condition": "Buen estado",
-  "size": "5.7 L",
-  "brand": "Instant",
-  "description": "Freidora de aire Instant Vortex de 6 cuartos (5.7 L) en color negro, con panel digital y canasta antiadherente. Funciona perfectamente y está en buen estado.",
-  "photos": [
-   "images/mv-38-1.jpg"
-  ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3a7cedc6-ddb1-40ea-bda0-9f3caba72e40"
-  },
-  "en": {
-   "title": "Instant Vortex 6 qt (5.7 L) air fryer",
-   "description": "Black Instant Vortex 6-quart (5.7 L) air fryer with digital panel and nonstick basket. Works perfectly, good condition.",
-   "size": "5.7 L"
-  }
- },
- {
-  "code": "MV-46",
-  "title": "Barra de luz LED bajo gabinete para cocina",
-  "price": 110,
-  "originalPrice": 0,
-  "cashPrice": 110,
-  "delivery": 0,
-  "category": "Iluminación",
-  "condition": "Buen estado",
-  "size": "50–60 cm de largo",
+  "size": "",
   "brand": "",
-  "description": "Barra de luz LED para bajo gabinete de cocina, cuerpo de aluminio con difusor, aprox. 50–60 cm. Funciona bien.",
-  "photos": [
-   "images/mv-46-1.jpg"
-  ],
-  "status": "vendido",
+  "description": "Copas de cristal para vino, champaña y martini, entre 6 y 8 piezas. Se venden juntas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5e66b304-26c9-41a6-8979-062843ae6dfd"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8ccd748b-4160-4bbf-9340-e87f5adb4402"
   },
   "en": {
-   "title": "Under-cabinet LED light bar for the kitchen",
-   "description": "Under-cabinet kitchen LED light bar, aluminum body with diffuser, about 50–60 cm. Works well.",
-   "size": "50–60 cm long"
+   "title": "Wine, champagne and martini glasses (6 to 8)",
+   "description": "Glass stemware for wine, champagne and martinis, 6 to 8 pieces, sold together. Photos coming soon.",
+   "size": ""
   }
  },
  {
-  "code": "MV-49",
-  "title": "Bote de basura chico con pedal, color crema",
-  "price": 60,
+  "code": "MV-121",
+  "title": "Vajilla: 6 a 10 platos, 3 bowls medianos y 3 chicos",
+  "price": 400,
   "originalPrice": 0,
-  "cashPrice": 60,
+  "cashPrice": 400,
   "delivery": 0,
-  "category": "Hogar",
+  "category": "Cocina",
   "condition": "Buen estado",
-  "size": "3–5 L",
+  "size": "",
   "brand": "",
-  "description": "Bote de basura pequeño con pedal, color crema con base negra, ideal para baño o recámara. Usado, funciona bien.",
-  "photos": [
-   "images/mv-49-1.jpg"
-  ],
-  "status": "vendido",
+  "description": "Juego de vajilla: entre 6 y 10 platos, 3 bowls medianos y 3 bowls chicos. Se vende completo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-127919b1-22f5-40d7-870f-16c00372e379"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-592bf1ac-7ae3-4489-879d-54faf4e0f18c"
   },
   "en": {
-   "title": "Small cream pedal trash can",
-   "description": "Small cream pedal trash can with a black base, great for a bathroom or bedroom. Used, works well.",
-   "size": "3–5 L"
+   "title": "Dinnerware: 6 to 10 plates, 3 medium and 3 small bowls",
+   "description": "Dinnerware set: 6 to 10 plates, 3 medium bowls and 3 small bowls, sold together. Photos coming soon.",
+   "size": ""
   }
  },
  {
-  "code": "MV-56",
-  "title": "Espejo de cuerpo completo arco marco negro",
-  "price": 580,
-  "originalPrice": 949,
-  "cashPrice": 580,
+  "code": "MV-122",
+  "title": "Vasos de vidrio (aprox. 5)",
+  "price": 120,
+  "originalPrice": 0,
+  "cashPrice": 120,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Juego de aproximadamente 5 vasos de vidrio. Se venden juntos. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d244d082-22c5-4a5a-8e3a-2a6b0050bcd3"
+  },
+  "en": {
+   "title": "Drinking glasses (about 5)",
+   "description": "Set of about 5 drinking glasses, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-123",
+  "title": "Batería de cocina: 2 ollas grandes, 2 ollas medianas y 2 sartenes",
+  "price": 600,
+  "originalPrice": 0,
+  "cashPrice": 600,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Batería de cocina de 6 piezas: 2 ollas grandes, 2 ollas chicas/medianas para sopa y 2 sartenes. Se vende completa. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-358be727-9020-4ef7-bde6-ebb355601bdf"
+  },
+  "en": {
+   "title": "Cookware set: 2 large pots, 2 medium pots and 2 frying pans",
+   "description": "6-piece cookware set: 2 large pots, 2 small/medium soup pots and 2 frying pans, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-124",
+  "title": "Lote grande de tuppers (30 a 50, incluye de vidrio)",
+  "price": 400,
+  "originalPrice": 0,
+  "cashPrice": 400,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lote grande de recipientes tipo tupper, entre 30 y 50 piezas de varios tamaños, incluye algunos de vidrio. Se vende todo junto. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3eb2e2a1-0250-4021-a269-ffc45432c207"
+  },
+  "en": {
+   "title": "Big lot of food containers (30 to 50, some glass)",
+   "description": "Big lot of food storage containers, 30 to 50 pieces in several sizes, including some glass ones, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-125",
+  "title": "Platón grande para fruta",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Cocina",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Platón grande para fruta o para servir. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8f04efec-126e-485e-828e-8a1f4c503f2f"
+  },
+  "en": {
+   "title": "Large fruit / serving platter",
+   "description": "Large platter for fruit or serving. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-126",
+  "title": "Plantas de interior: 2 teléfono, 1 tipo moneda de la suerte y 1 tropical",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
   "delivery": 0,
   "category": "Decoración",
   "condition": "Buen estado",
-  "size": "50 x 145 cm aprox.",
+  "size": "",
   "brand": "",
-  "description": "Espejo de cuerpo completo con forma de arco y marco metálico negro, aprox. 50x145 cm. En buen estado, sin manchas ni despostilladuras.",
-  "photos": [
-   "images/mv-56-1.jpg"
-  ],
-  "status": "vendido",
+  "description": "4 plantas de interior: 2 teléfono (pothos), 1 tipo moneda de la suerte y 1 tropical. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bd2680fd-7ec2-4453-a165-4b881cae293c"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a01607fd-d005-41e4-886e-26b6d8acca3c",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-1d71e9d4-97cd-4c9e-97f4-7dbf7a2b73ed"
   },
   "en": {
-   "title": "Arched full-length mirror, black frame",
-   "description": "Arched full-length mirror with a black metal frame, about 50 x 145 cm. Good condition, no spots or chips.",
-   "size": "About 50 x 145 cm"
+   "title": "Indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical",
+   "description": "4 indoor plants: 2 pothos, 1 lucky-coin type and 1 tropical plant. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "size": ""
+  },
+  "qty": 4,
+  "allPrice": 350
+ },
+ {
+  "code": "MV-127",
+  "title": "Escalones curvos para gato",
+  "price": 250,
+  "originalPrice": 0,
+  "cashPrice": 250,
+  "delivery": 0,
+  "category": "Mascotas",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Escalera/escalones redondeados para gato. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-2f561e2b-055b-4720-9dc8-1fbd1f6f88d2"
+  },
+  "en": {
+   "title": "Curved cat steps",
+   "description": "Rounded steps for cats. Photos coming soon.",
+   "size": ""
   }
  },
  {
-  "code": "MV-69",
-  "title": "Lámpara de mesa hongo naranja estilo retro",
-  "price": 130,
-  "originalPrice": 650,
-  "cashPrice": 130,
+  "code": "MV-128",
+  "title": "Rodilleras para ciclismo",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 50,
   "delivery": 0,
-  "category": "Iluminación",
+  "category": "Movilidad",
   "condition": "Buen estado",
-  "size": "Ø 34 x 27 cm aprox.",
+  "size": "",
   "brand": "",
-  "description": "Lámpara de mesa tipo hongo color naranja, estilo retro de los 70 (réplica estilo Nesso). Aprox. 34 cm de diámetro x 27 cm de alto. Funciona perfecto, en buen estado.",
-  "photos": [
-   "images/mv-69-1.jpg"
-  ],
-  "status": "vendido",
+  "description": "Rodilleras de protección para andar en bici. Casi regaladas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
   "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-57a4e1a9-1344-4ca7-a9d4-c1eae5c93f79"
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-182f1333-b35a-48ac-8bee-51884ade15f6"
   },
   "en": {
-   "title": "Retro orange mushroom table lamp",
-   "description": "Orange mushroom table lamp in a '70s retro style (Nesso-style replica). About 34 cm diameter x 27 cm tall. Works perfectly, good condition.",
-   "size": "About Ø 34 x 27 cm"
+   "title": "Cycling knee pads",
+   "description": "Protective knee pads for cycling. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-129",
+  "title": "Repisas esquineras colgantes IKEA para regadera",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 50,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Repisas/canastillas esquineras IKEA para colgar en la regadera, para shampoo y jabón. Casi regaladas. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-276309ce-9990-446b-a27b-71c189b00e67"
+  },
+  "en": {
+   "title": "IKEA hanging corner shower caddies",
+   "description": "IKEA hanging corner caddies for the shower, for shampoo and soap. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-130",
+  "title": "Toallero",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 50,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Toallero. Casi regalado. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-df0fcb48-b9e5-4f8b-837e-ed282c79163b"
+  },
+  "en": {
+   "title": "Towel holder",
+   "description": "Towel holder. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-131",
+  "title": "Secadora de pelo",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Secadora de pelo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-fb27e1ee-96de-436d-af50-2661d9cc3037"
+  },
+  "en": {
+   "title": "Hair dryer",
+   "description": "Hair dryer. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-132",
+  "title": "Plancha para el cabello (alaciadora)",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Plancha alaciadora para el cabello. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-240a93ee-5366-430f-9e86-ffc19c945e81"
+  },
+  "en": {
+   "title": "Hair straightener",
+   "description": "Hair straightener. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-133",
+  "title": "Bocina Bluetooth Ultimate Ears MEGABOOM 3",
+  "price": 1500,
+  "originalPrice": 0,
+  "cashPrice": 1500,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "Ultimate Ears",
+  "description": "Bocina Bluetooth portátil Ultimate Ears MEGABOOM 3: sonido de 360° con graves potentes, resistente al agua y al polvo, y flota. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-46bf0091-bde4-4ba3-b12f-77e4e2312bf6"
+  },
+  "en": {
+   "title": "Ultimate Ears MEGABOOM 3 Bluetooth speaker",
+   "description": "Ultimate Ears MEGABOOM 3 portable Bluetooth speaker: 360° sound with deep bass, waterproof, dustproof and it floats. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-134",
+  "title": "Espejo pequeño",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Espejo pequeño. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-c8b32a87-8737-4289-a8db-37c1d4c8ec0c"
+  },
+  "en": {
+   "title": "Small mirror",
+   "description": "Small mirror. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-135",
+  "title": "Organizador giratorio redondo IKEA para maquillaje y skincare",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "IKEA",
+  "description": "Organizador redondo de plástico IKEA que gira, para maquillaje, cremas y productos de skincare. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-bf27e401-b0e4-4db9-b6d7-789e643d8d0e"
+  },
+  "en": {
+   "title": "IKEA rotating round makeup / skincare organizer",
+   "description": "IKEA round plastic organizer that spins, for makeup, creams and skincare products. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-136",
+  "title": "Organizadores IKEA tipo cubos pequeños",
+  "price": 80,
+  "originalPrice": 0,
+  "cashPrice": 80,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "IKEA",
+  "description": "Organizadores IKEA en forma de cubos pequeños, para maquillaje, accesorios o escritorio. Se venden juntos. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d14763a8-b328-42c7-90c1-8d8569af437d"
+  },
+  "en": {
+   "title": "IKEA small cube organizers",
+   "description": "IKEA small cube-shaped organizers for makeup, accessories or a desk, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-137",
+  "title": "Organizador angosto blanco para papel de baño",
+  "price": 150,
+  "originalPrice": 0,
+  "cashPrice": 150,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Mueble angosto blanco para guardar papel de baño, con cajón arriba y puerta con rejilla; cabe junto al escusado. Es el que se ve a la izquierda del baño en la segunda foto (solo el mueble). En buen estado.",
+  "photos": [
+   "images/mv-137-1.jpg",
+   "images/mv-107-2.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-a01b1112-c909-479d-a1ed-c1f14f128791"
+  },
+  "en": {
+   "title": "Slim white toilet paper storage cabinet",
+   "description": "Slim white cabinet for toilet paper, with a top drawer and a slatted door; fits next to the toilet. It's the one on the left of the toilet in the second photo (cabinet only). Good condition.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-138",
+  "title": "Ganchos de terciopelo negros (aprox. 100)",
+  "price": 250,
+  "originalPrice": 0,
+  "cashPrice": 250,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lote de aproximadamente 100 ganchos de ropa de terciopelo negro, delgados y antideslizantes. Se venden todos juntos. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-37417fc2-c437-478e-9bd4-7dc86749e1e7"
+  },
+  "en": {
+   "title": "Black velvet hangers (about 100)",
+   "description": "Lot of about 100 slim, non-slip black velvet clothes hangers, sold together. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-139",
+  "title": "Ganchos de plástico blancos (aprox. 20)",
+  "price": 50,
+  "originalPrice": 0,
+  "cashPrice": 50,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Lote de aproximadamente 20 ganchos de ropa de plástico blanco. Se venden juntos. Casi regalados. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-d3920c6b-3d02-41bd-9ecb-fc918974130a"
+  },
+  "en": {
+   "title": "White plastic hangers (about 20)",
+   "description": "Lot of about 20 white plastic clothes hangers, sold together. Almost free. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-140",
+  "title": "Organizador de joyería IKEA",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Organización",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "IKEA",
+  "description": "Organizador de joyería de IKEA para aretes, collares y anillos. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-0e878788-d629-4d63-b45d-e37b8cd4229f"
+  },
+  "en": {
+   "title": "IKEA jewelry organizer",
+   "description": "IKEA jewelry organizer for earrings, necklaces and rings. Photos coming soon.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-141",
+  "title": "Plantas decorativas (4)",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "4 plantas decorativas. Precio por planta; las 4 por $330 en efectivo. Fotos próximamente.",
+  "photos": [],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-23a766ef-21c8-41c5-8d51-fd57b64ff6d1",
+   "all": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-8bc7fd6e-64db-4945-bf64-a02ce39a7cd4"
+  },
+  "en": {
+   "title": "Decorative plants (4)",
+   "description": "4 decorative plants. Price is per plant; all 4 for $330 cash. Photos coming soon.",
+   "size": ""
+  },
+  "qty": 4,
+  "allPrice": 350
+ },
+ {
+  "code": "MV-142",
+  "title": "Cuadro enmarcado La Anunciación (Leonardo da Vinci)",
+  "price": 500,
+  "originalPrice": 0,
+  "cashPrice": 500,
+  "delivery": 0,
+  "category": "Decoración",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Reproducción enmarcada de La Anunciación de Leonardo da Vinci, pintura renacentista. Es el cuadro que está arriba del sofá grande de la sala en la foto. Foto propia del cuadro próximamente.",
+  "photos": [
+   "images/hero/IMG_4221.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-4c695c12-5134-4661-8e48-c08d30056b72"
+  },
+  "en": {
+   "title": "Framed print: The Annunciation (Leonardo da Vinci)",
+   "description": "Framed reproduction of Leonardo da Vinci's Annunciation, a Renaissance painting. It's the one above the big sofa in the living room photo. Close-up photo coming soon.",
+   "size": ""
   }
  }
 ]
