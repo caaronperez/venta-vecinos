@@ -3259,7 +3259,7 @@
  },
  {
   "code": "MV-130",
-  "title": "Toallero",
+  "title": "Toallero de mesa para toalla de manos (doble aro)",
   "price": 50,
   "originalPrice": 0,
   "cashPrice": 50,
@@ -3268,15 +3268,17 @@
   "condition": "Buen estado",
   "size": "",
   "brand": "",
-  "description": "Toallero. Casi regalado. Fotos próximamente.",
-  "photos": [],
+  "description": "Toallero de pie para lavabo o tocador, metálico color níquel satinado, con dos aros y base redonda. Solo el toallero; la toalla no se incluye. Casi regalado.",
+  "photos": [
+   "images/mv-130-1.jpg"
+  ],
   "status": "disponible",
   "links": {
    "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-df0fcb48-b9e5-4f8b-837e-ed282c79163b"
   },
   "en": {
-   "title": "Towel holder",
-   "description": "Towel holder. Almost free. Photos coming soon.",
+   "title": "Countertop hand-towel stand (double ring)",
+   "description": "Freestanding hand-towel holder for the vanity, satin-nickel metal with two rings and a round base. Stand only, towel not included. Almost free.",
    "size": ""
   }
  },
@@ -3592,6 +3594,31 @@
   "en": {
    "title": "Handy by Hergom 403B compressor nebulizer, new",
    "description": "Handy by Hergom 403B compressed-air nebulizer with an oil-free pump. New, in its box.",
+   "size": ""
+  }
+ },
+ {
+  "code": "MV-144",
+  "title": "Cesto para ropa sucia de tela resistente",
+  "price": 100,
+  "originalPrice": 0,
+  "cashPrice": 100,
+  "delivery": 0,
+  "category": "Hogar",
+  "condition": "Buen estado",
+  "size": "",
+  "brand": "",
+  "description": "Cesto redondo para ropa sucia de tela gruesa y resistente color gris, con asas tipo piel y estampado \"Deluxe Laundry Service\". Plegable. En buen estado.",
+  "photos": [
+   "images/mv-144-1.jpg"
+  ],
+  "status": "disponible",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-3d9c99c5-1db4-433f-a82c-da7fec33b1f9"
+  },
+  "en": {
+   "title": "Sturdy fabric laundry hamper",
+   "description": "Round laundry hamper in thick, sturdy gray fabric with faux-leather handles and a \"Deluxe Laundry Service\" print. Collapsible. Good condition.",
    "size": ""
   }
  }
