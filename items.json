@@ -1205,6 +1205,31 @@
   }
  },
  {
+  "code": "MV-08",
+  "title": "Bocina Sonos Roam 2 negra, WiFi + Bluetooth",
+  "price": 1050,
+  "originalPrice": 3699,
+  "cashPrice": 1050,
+  "delivery": 0,
+  "category": "Electrónica",
+  "condition": "Como nuevo",
+  "size": "17 x 6 x 6 cm",
+  "brand": "Sonos",
+  "description": "Bocina portátil Sonos Roam 2 color negro, WiFi y Bluetooth, AirPlay 2, resistente al agua IP67. En muy buen estado. Se entrega restablecida de fábrica con cable USB-C.",
+  "photos": [
+   "images/mv-08-1.jpg"
+  ],
+  "status": "vendido",
+  "links": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-dc85a576-74fa-456a-a116-0b10456b6e29"
+  },
+  "en": {
+   "title": "Sonos Roam 2 speaker, black, Wi-Fi + Bluetooth",
+   "description": "Black Sonos Roam 2 portable speaker: Wi-Fi and Bluetooth, AirPlay 2, IP67 waterproof. Very good condition. Factory reset, with USB-C cable.",
+   "size": "17 x 6 x 6 cm"
+  }
+ },
+ {
   "code": "MV-10",
   "title": "Lámpara de esquina LED RGB con control y app WiFi",
   "price": 240,
