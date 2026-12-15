@@ -652,9 +652,9 @@
  {
   "code": "MV-23",
   "title": "Arenero automático autolimpiable MeoWant WiFi + tapete",
-  "price": 2680,
+  "price": 3340,
   "originalPrice": 6479,
-  "cashPrice": 2680,
+  "cashPrice": 3340,
   "delivery": 0,
   "category": "Mascotas",
   "condition": "Buen estado",
@@ -664,16 +664,17 @@
   "photos": [
    "images/mv-23-1.jpg"
   ],
-  "status": "vendido",
-  "links": {
-   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5c183d1b-311c-49a7-9ee2-8991f59fde29"
-  },
+  "status": "disponible",
+  "links": {},
   "en": {
    "title": "MeoWant self-cleaning Wi-Fi litter box + mat",
    "description": "MeoWant MW-SC01 automatic self-cleaning litter box with Wi-Fi app and safety sensors, for big cats or multi-cat homes. Litter-trapping mat included. Works perfectly; washed and disinfected before handover. This one can be picked up until December 16 or 17.",
    "size": "60 x 58 x 68 cm"
   },
-  "wasPrice": 3340
+  "wasPrice": null,
+  "mpLinksPaused": {
+   "pickup": "https://www.mercadopago.com.mx/checkout/v1/redirect?pref_id=77839444-5c183d1b-311c-49a7-9ee2-8991f59fde29"
+  }
  },
  {
   "code": "MV-24",
@@ -2333,7 +2334,7 @@
    "images/mv-79-1.jpg",
    "images/mv-79-2.jpg"
   ],
-  "status": "vendido",
+  "status": "disponible",
   "links": {},
   "en": {
    "title": "2 umbrella trees (schefflera) 2.2 m in black pots · $950 each",
@@ -3786,7 +3787,7 @@
    "images/mv-133-1.jpg",
    "images/mv-133-2.jpg"
   ],
-  "status": "vendido",
+  "status": "disponible",
   "links": {},
   "en": {
    "title": "Ultimate Ears MEGABOOM 3 Bluetooth speaker",
